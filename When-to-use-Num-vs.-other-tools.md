@@ -1,10 +1,9 @@
 Use Num when you have small data, or small tasks, or one-time needs, or development needs.
-
 For example, if you want a quick one-time result on your command line, then Num is good.
 
 Use other tools when you have large data, or large tasks, or oft-repeating needs, or production stability needs.
 
-## When to use R
+### When to use R
 
 We suggest R and its tools, such as CRAN and R Studio, when:
 
@@ -15,7 +14,7 @@ We suggest R and its tools, such as CRAN and R Studio, when:
   * Your data set fits comfortably in your computer's memory.
   * You want a quick easy way to try visualizations and algorithms.
 
-## When to use Python
+### When to use Python
 
 We suggest Python and its tools, such as pandas and scikit, when:
   
